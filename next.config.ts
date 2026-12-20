@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_VERSION: `${name}@${version}`,
   },
+  experimental: {
+    // Next.js 16.5 の React debug channel による headless ブラウザでの
+    // hydration deadlock を回避する (profile でも発生)
+    reactDebugChannel: false,
+  },
   headers: async () => {
     return [
       {
@@ -34,7 +39,12 @@ const nextConfig: NextConfig = {
     ]
   },
   images: {
-    domains: ["clips-media-assets2.twitch.tv"],
+    remotePatterns: [
+      {
+        hostname: "clips-media-assets2.twitch.tv",
+        protocol: "https",
+      },
+    ],
   },
   reactStrictMode: true,
 }
