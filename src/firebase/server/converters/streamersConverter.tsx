@@ -3,6 +3,7 @@ import {
   FirestoreDataConverter,
   QueryDocumentSnapshot,
 } from "firebase-admin/firestore"
+
 import { Streamer } from "@/models/streamer"
 
 export const streamersConverter: FirestoreDataConverter<{

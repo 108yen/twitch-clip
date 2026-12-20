@@ -1,6 +1,7 @@
 "use client"
 import { useBreakpoint, useNotice, useOS } from "@yamada-ui/react"
 import { useEffect, useState } from "react"
+
 import { ClipProvider } from "@/contexts"
 import { Clip } from "@/models/clip"
 import { ClipDoc } from "@/models/clipDoc"

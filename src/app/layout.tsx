@@ -1,6 +1,7 @@
 import { UIProvider } from "@yamada-ui/react"
 import { Viewport } from "next"
 import { ReactNode, Suspense } from "react"
+
 import { PageProvider } from "@/contexts"
 import { config, theme } from "@/theme"
 import { Header } from "@/ui/components/layouts"

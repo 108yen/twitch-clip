@@ -2,6 +2,7 @@
 
 import { StarIcon } from "@yamada-ui/lucide"
 import { dataAttr, IconButton, Tooltip } from "@yamada-ui/react"
+
 import { useToggleFavorite } from "@/hooks"
 import { Clip } from "@/models/clip"
 
