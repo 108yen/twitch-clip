@@ -54,7 +54,18 @@
     "typecheck",
     "typegen",
     "unkonow",
-    "vercel"
+    "vercel",
+    "oxfmt",
+    "oxlint",
+    "activedescendant",
+    "menuitemcheckbox",
+    "menuitemradio",
+    "nonconstructor",
+    "nonoctal",
+    "polyfillio",
+    "spinbutton",
+    "textnodes",
+    "treegrid"
   ],
   "ignorePaths": ["./src/constant/streamers.ts"]
 }

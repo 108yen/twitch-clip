@@ -1,7 +1,9 @@
 "use client"
 import Script from "next/script"
 import React, { useEffect, useMemo } from "react"
+
 import { GAParams } from "@/types/google"
+
 import { getDisplayMode, getThemeMode } from "./mode"
 
 declare global {
@@ -34,6 +36,7 @@ export function GoogleAnalytics({
     [colorMode, config, debugMode, displayMode, themeScheme],
   )
 
+  // oxlint-disable-next-line react/globals -- module-level name set once, mirroring @next/third-parties
   currDataLayerName ??= dataLayerName
 
   useEffect(() => {

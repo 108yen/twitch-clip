@@ -1,14 +1,12 @@
 import { withSentryConfig } from "@sentry/nextjs"
 import { NextConfig } from "next"
+
 import { name, version } from "./package.json"
 
 const nextConfig: NextConfig = {
   cacheMaxMemorySize: 1572864000, // 1.5G = 1500 * 1024 * 1024
   env: {
     NEXT_PUBLIC_VERSION: `${name}@${version}`,
-  },
-  eslint: {
-    ignoreDuringBuilds: true,
   },
   headers: async () => {
     return [

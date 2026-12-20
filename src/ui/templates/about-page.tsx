@@ -1,8 +1,11 @@
 import { readFile } from "fs/promises"
+
 import { MDXRemote } from "next-mdx-remote/rsc"
 import remarkGfm from "remark-gfm"
+
 import { components } from "@/ui/components/mdx"
 import { DocumentLayout } from "@/ui/layouts"
+
 import { AboutFooter } from "../components/layouts"
 
 export async function About() {

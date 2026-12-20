@@ -36,6 +36,7 @@ import {
 } from "@yamada-ui/react"
 import Link from "next/link"
 import { MouseEvent, RefObject, useMemo, useRef, useState } from "react"
+
 import { CLIP_LIST } from "@/constant/clip-list"
 import { useClip } from "@/contexts"
 import { useLongPress, useToggleFavorite } from "@/hooks"
@@ -44,6 +45,7 @@ import { Team } from "@/models/streamer"
 import { getTabs } from "@/utils/clip"
 import { sendGAEvent } from "@/utils/google-analytics"
 import { createTwitterUrl, formatDate, toISO8601Duration } from "@/utils/string"
+
 import { InlineAD } from "../adsense"
 import { DrawerButton, DrawerButtonProps } from "../form"
 import { HexagonOutlined, SkeletonAvatar, X } from "../media-and-icons"

@@ -1,4 +1,5 @@
 import { Metadata, NextPageProps } from "next"
+
 import { STREAMERS } from "@/constant/streamers"
 import { unstable_getClips } from "@/firebase/server"
 import { StreamerClipPage } from "@/ui/templates"

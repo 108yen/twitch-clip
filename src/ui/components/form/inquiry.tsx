@@ -10,6 +10,7 @@ import {
   VStack,
 } from "@yamada-ui/react"
 import { FormEvent, useActionState } from "react"
+
 import { postInquiry } from "@/firebase/server/inquiry"
 import { inquiryScheme } from "@/scheme"
 import { sendGAEvent } from "@/utils/google-analytics"

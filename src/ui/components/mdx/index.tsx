@@ -16,6 +16,7 @@ import {
   Th,
 } from "@yamada-ui/react"
 import { MDXComponents } from "mdx/types"
+
 import { Inquiry } from "../form"
 import { Link } from "./link"
 

@@ -8,6 +8,7 @@ import {
   useMemo,
   useState,
 } from "react"
+
 import { Clip } from "@/models/clip"
 import {
   deleteClip as idbDeleteClip,

@@ -11,7 +11,8 @@ applyTo: "**"
 ```
 CHANGELOG.md                # 変更履歴
 cspell.json                 # スペルチェック設定
-eslint.config.mjs           # ESLint設定
+oxlint.config.ts            # oxlint設定
+oxfmt.config.ts             # oxfmt設定
 firestore-debug.log         # Firestoreデバッグログ
 ignore-build-step.sh        # ビルドステップ無効化用スクリプト
 lefthook.yaml               # Gitフック設定

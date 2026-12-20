@@ -3,6 +3,7 @@ import {
   FirestoreDataConverter,
   QueryDocumentSnapshot,
 } from "firebase-admin/firestore"
+
 import { ClipDoc } from "@/models/clipDoc"
 
 export const clipDocConverter: FirestoreDataConverter<ClipDoc> = {

@@ -40,7 +40,6 @@ next-env.d.ts
 
 # cashe
 .cspellcache
-.eslintcache
 
 data
 
@@ -54,5 +53,3 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 
-# eslint
-eslint-typegen.d.ts
