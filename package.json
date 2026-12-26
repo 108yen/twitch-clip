@@ -58,7 +58,7 @@
     "@clack/prompts": "^1.0.0",
     "@commitlint/cli": "^21.0.0",
     "@commitlint/config-conventional": "^21.0.0",
-    "@cspell/eslint-plugin": "^9.6.4",
+    "@cspell/eslint-plugin": "^10.0.0",
     "@octokit/plugin-throttling": "^11.0.3",
     "@playwright/test": "^1.58.2",
     "@types/gtag.js": "^0.0.20",
