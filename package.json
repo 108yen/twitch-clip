@@ -72,7 +72,7 @@
     "dotenv": "^18.0.0",
     "eslint-plugin-perfectionist": "^5.5.0",
     "eslint-plugin-unused-imports": "^4.4.1",
-    "firebase-tools": "^15.6.0",
+    "firebase-tools": "^16.0.0",
     "lefthook": "^2.1.1",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
