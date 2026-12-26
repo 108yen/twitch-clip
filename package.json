@@ -64,7 +64,7 @@
     "@types/gtag.js": "^0.0.20",
     "@types/mdx": "^2.0.13",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "axios": "^1.13.5",
     "concurrently": "^10.0.0",
